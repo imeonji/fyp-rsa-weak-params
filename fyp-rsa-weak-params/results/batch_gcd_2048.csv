@@ -1,0 +1,7 @@
+bits,keys,vulnerable,found,pairwise_s,pairwise_kind,batch_s,batch_fast_s,batch_gmp_s,speedup_fast,correct
+2048,64,2,2,0.5092,measured,0.0761,0.0997,0.0046,5.1,True
+2048,128,4,4,2.0586,measured,0.2667,0.3112,0.0119,6.6,True
+2048,256,8,8,8.2409,measured,0.9807,0.9624,0.0317,8.6,True
+2048,512,16,16,32.9725,measured,3.7307,2.9509,0.0806,11.2,True
+2048,1024,32,32,132.0191,extrapolated,14.4877,9.0175,0.2031,14.6,True
+2048,2048,64,64,528.3346,extrapolated,56.781,27.3222,0.495,19.3,True
